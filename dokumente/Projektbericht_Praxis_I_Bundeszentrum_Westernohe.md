@@ -76,7 +76,7 @@ Zugleich hatte es für die Arbeit einen positiven Effekt: Die Mittelschulkinder 
 
 ### 4.2 Methodische Möglichkeiten der Arbeit mit der Zielgruppe
 
-Die methodischen Möglichkeiten im BZW sind eng an den Ablauf einer Klassenfahrt gebunden. Kennenlernspiele im Stuhlkreis, Rallyes, Kooperationsspiele, der Niedrigseilgarten, Lagerfeuer und Nachtwanderung sowie eine gemeinsame Reflexion am letzten Tag bilden das Gerüst. Dazu kommt Material aus einem eigenen Raum: Kisten mit Workshops, Rätseln und Bastelsachen, die wir je nach Klasse und Programm auswählen.
+In der Praxis habe ich verschiedene pädagogische Methoden eingesetzt, die sich aus den Situationen auf den Klassenfahrten ergaben: vom Kennenlernspiel im Stuhlkreis über Learning by Doing bei Rallye, Kooperationsspielen und Niedrigseilgarten bis zur geplanten Abschlussreflexion am letzten Morgen. Dazu kamen Lagerfeuer und Nachtwanderung sowie Material aus einem eigenen Raum: Kisten mit Workshops, Rätseln und Bastelsachen, die wir je nach Klasse und Programm auswählen.
 
 Was mich an diesen Methoden überzeugt hat, ist, dass sie wenig erklären und viel ausprobieren. Das entspricht dem Learning by Doing aus der Pfadfinderischen Methodik. Beim Niedrigseilgarten etwa schaffen die Kinder die Übung nur gemeinsam. Hier wird die Großgruppe zum Lernraum für soziale Kompetenzen, ohne dass wir das theoretisch einleiten müssen. Ähnlich war es bei Kooperationsspielen und bei der Rallye über den Zeltplatz: Die Kinder lösen Aufgaben in Kleingruppen und kommen als Klasse wieder zusammen.
 
