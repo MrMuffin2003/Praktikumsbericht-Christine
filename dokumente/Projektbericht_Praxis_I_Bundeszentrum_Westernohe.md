@@ -62,7 +62,7 @@ Wie sehr diese Haltung, vielleicht sogar eine Lebenseinstellung, einen prägt, h
 
 ## 4 Auswertung der Praktikumserfahrung im Hinblick auf die Berufsrolle (Reflexion)
 
-Noch zu schreiben, mindestens die Hälfte des Berichts (4–5 Seiten). Mögliche Unterpunkte laut Handreichung: 4.1 Erfahrungen mit der Zielgruppe, 4.2 Methodische Möglichkeiten der Arbeit mit der Zielgruppe, 4.3 Zentrale Tätigkeiten, Erfahrungen und erlernte Kompetenzen, 4.4 Beschreibung und Reflexion eines Falls, 4.5 Berufliche Aufgaben und Stellung von Sozialarbeiterinnen in der Institution.*
+Mindestens die Hälfte des Berichts (4–5 Seiten). Unterpunkte laut Handreichung: 4.1 Erfahrungen mit der Zielgruppe, 4.2 Methodische Möglichkeiten der Arbeit mit der Zielgruppe, 4.3 Zentrale Tätigkeiten, Erfahrungen und erlernte Kompetenzen, 4.4 Beschreibung und Reflexion eines Falls, 4.5 Berufliche Aufgaben und Stellung von Sozialarbeiter*innen in der Institution. Aus 4 können Punkte ausgewählt und eigene ergänzt werden.
 
 ### 4.1 Erfahrungen mit der Zielgruppe
 
@@ -73,3 +73,13 @@ Besonders deutlich wurde das am Lagerfeuer. Ein Kind stand im Rauch, seine Augen
 Einen deutlichen Unterschied habe ich zwischen den Schularten erlebt. Meine ersten beiden Klassenfahrten waren mit einer Mittelschule, die beiden letzten mit einem Gymnasium. Bei den Mittelschulklassen hatte ich den Eindruck, dass einige Kinder aus schwierigeren Verhältnissen kamen und manche noch nie im Wald gewesen waren. Ein Schulbegleiter der Mittelschule bestätigte mir im Gespräch, dass das leider nicht ungewöhnlich sei und dass manche Kinder zum Beispiel die Uhr nicht lesen konnten. Das hat mich nachdenklich gemacht.
 
 Zugleich hatte es für die Arbeit einen positiven Effekt: Die Mittelschulkinder waren viel leichter zu begeistern. Das Lagerfeuer war für sie ein Highlight, der Wald ebenso. Für die Gymnasialklassen war beides weniger besonders. Dafür konnte ich bei ihnen an einem ganz anderen Punkt ansetzen, zum Beispiel bei der Rallye über den Zeltplatz, und anspruchsvollere Aufgaben stellen. Ich musste das Programm dort aber auch anspruchsvoller gestalten.
+
+### 4.2 Methodische Möglichkeiten der Arbeit mit der Zielgruppe
+
+Die methodischen Möglichkeiten im BZW sind eng an den Ablauf einer Klassenfahrt gebunden. Kennenlernspiele im Stuhlkreis, Rallyes, Kooperationsspiele, der Niedrigseilgarten, Lagerfeuer und Nachtwanderung sowie eine gemeinsame Reflexion am letzten Tag bilden das Gerüst. Dazu kommt Material aus einem eigenen Raum: Kisten mit Workshops, Rätseln und Bastelsachen, die wir je nach Klasse und Programm auswählen.
+
+Was mich an diesen Methoden überzeugt hat, ist, dass sie wenig erklären und viel ausprobieren. Das entspricht dem Learning by Doing aus der Pfadfinderischen Methodik. Beim Niedrigseilgarten etwa schaffen die Kinder die Übung nur gemeinsam. Hier wird die Großgruppe zum Lernraum für soziale Kompetenzen, ohne dass wir das theoretisch einleiten müssen. Ähnlich war es bei Kooperationsspielen und bei der Rallye über den Zeltplatz: Die Kinder lösen Aufgaben in Kleingruppen und kommen als Klasse wieder zusammen.
+
+Für „Vom Rind zum Burger“ habe ich in der dritten Woche selbst eine Rallye geplant. Dabei musste ich den Unterschied zwischen den Schularten mitdenken, den ich unter 4.1 beschrieben habe. Am Gymnasium konnte ich die Aufgaben anspruchsvoller stellen. Bei den Mittelschulklassen habe ich stärker auf Begeisterung und unmittelbares Erleben gesetzt, etwa über Lagerfeuer und Wald.
+
+Am Abend wirkten Lagerfeuer und Nachtwanderung anders als das Tagesprogramm. Hier ging es weniger um Aufgaben als um Atmosphäre und um ein gemeinsames Erlebnis außerhalb des Schulalltags. Am dritten Tag haben wir mit den Kindern reflektiert, während die Lehrkräfte parallel mit der Leitung Pädagogik gesprochen haben. Diese Abschlussrunde hat mir gezeigt, dass Methode nicht nur Aktion ist, sondern auch das gemeinsame Nachdenken darüber, was die Klasse erlebt hat.
