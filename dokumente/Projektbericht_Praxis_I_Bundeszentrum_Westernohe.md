@@ -54,6 +54,8 @@ Alle Stellen im BZW trägt das BSG. Dazu gehören die hauptamtlichen Leitungen f
 
 ## Exkurs: Pfadfinderpädagogik
 
+[Hier neuer Absatz, wird gemeinsam erarbeitet]
+
 Die DPSG versteht sich als Erziehungsverband mit eigenem Erziehungsauftrag, als Werkstatt der Demokratie und als Ort nonformaler Bildung. Grundlage ist die Pfadfinderische Methodik, die aus acht zusammenhängenden Elementen besteht: Gesetz und Versprechen, Groß- und Kleingruppe, Lebendiges Mitglied der Gemeinde, Learning by Doing, Natur, Persönliche Weiterentwicklung, Stil und Kultur sowie Unterstützung durch Erwachsene.
 
 [Hier Abbildung einfügen: Scout Method, Ordnung der DPSG, Abbildung 1, Quelle: WOSM]
