@@ -40,15 +40,13 @@ Die DPSG ist in vier Ebenen gegliedert: Bundes-, Diözesan-, Bezirks- und Stamme
 
 ## 3 Finanzierung der Stelle und der Einrichtung inkl. ihrer rechtlichen Grundlagen
 
-Entwurf, noch zu überarbeiten (u. a. Rückbezug auf Punkt 1, BSG-Abkürzung, ausführlicherer Aufbau).
+Wie bereits in Punkt 1 beschrieben, ist das BZW Teil der DPSG, die als Mitgliedsverband im BDKJ organisiert ist. Rechtsträger aller Bundeseinrichtungen der DPSG und damit auch des BZW ist das BSG, das ich in Punkt 2 als Dach der beiden Standorte vorgestellt habe. Dort liegt die Gesamtverwaltung, zum Beispiel die Buchhaltung und die Abwicklung von Fördermitteln. Das BZW trägt einen Teil der Verantwortung mit und arbeitet eng mit dem BSG zusammen. Die volle rechtliche und finanzielle Verantwortung liegt aber beim Träger.
 
-Wie bereits in Punkt 1 beschrieben, ist das BZW Teil der DPSG, die als Mitgliedsverband im BDKJ organisiert ist. Rechtsträger aller Bundeseinrichtungen der DPSG, und damit auch des BZW, ist das BSG. Die Gesamtverwaltung, etwa Buchhaltung und Fördermittelabwicklung, liegt daher beim BSG. Das BZW trägt jedoch einen Teil der Verantwortung mit und arbeitet eng mit dem BSG zusammen. Die volle rechtliche und finanzielle Verantwortung liegt beim Träger.
+Die rechtliche Grundlage für die Arbeit der DPSG ist das Achte Buch Sozialgesetzbuch (SGB VIII). Als anerkannter Träger der freien Jugendhilfe wird sie darauf aufbauend gefördert. Die Jugendarbeit und die Förderung der Jugendverbände sind in den §§ 11 und 12 SGB VIII verankert. Auf Bundesebene ist der Kinder- und Jugendplan des Bundes (KJP) das zentrale Förderinstrument, der sich auf § 83 SGB VIII stützt.
 
-Als anerkannter Träger der freien Jugendhilfe wird die Arbeit der DPSG auf Grundlage des Achten Buches Sozialgesetzbuch (SGB VIII) gefördert. Die Jugendverbandsarbeit ist dort in den §§ 11 und 12 verankert (bitte prüfen). Auf Bundesebene ist der Kinder- und Jugendplan des Bundes (KJP) das zentrale Förderinstrument, das sich auf § 83 SGB VIII stützt.
+Das BZW selbst finanziert sich überwiegend über Belegungsgebühren. Gruppen und Schulklassen zahlen für Übernachtung und Verpflegung, dazu kommen die gebuchten Programme für Klassenfahrten, wie ich sie in Punkt 1 beschrieben habe. Ergänzend fließen Fördermittel und Mittel der DPSG in das Bundeszentrum. Dafür gibt es im Organigramm die Stelle Assistenz und Fördermittel. Die Grundlage für das Klassenfahrtenprogramm war außerdem ein DBU-Projekt von 2010 bis 2013. Auch das Rüsthaus ist, wie in Punkt 2 erwähnt, eine Einnahmequelle für den Verband.
 
-Das BZW selbst finanziert sich überwiegend über Belegungsgebühren. Gruppen und Schulklassen zahlen für Übernachtung und Verpflegung, hinzu kommen gebuchte Programme für Klassenfahrten. Ergänzend fließen Fördermittel sowie Mittel der DPSG in das Bundeszentrum. Dafür gibt es im Organigramm auch die Stelle Assistenz und Fördermittel.
-
-Alle Stellen im Bundeszentrum werden vom BSG getragen, sowohl die der hauptamtlichen Leitungen im Bereich Verwaltung und Pädagogik als auch die der Auftragssachbearbeitung, der Haustechnik und der Hauswirtschaft, ebenso die Plätze der Freiwilligendienstleistenden. Die Teamer*innen sind projektbezogen tätig und erhalten einen Vertrag, der über die Jugendleiterpauschale abgerechnet wird. Für den Umgestaltungsprozess bis 2030 wurde, wie im Organigramm dargestellt, zusätzlich die projektbefristete Stelle des Übergangsmanagements geschaffen. Sie ist neben der Leitung Pädagogik und der Leitung Verwaltung eine von drei Leitungen im BZW und direkt der Geschäftsführung des BSG unterstellt.
+Alle Stellen im BZW trägt das BSG. Dazu gehören die hauptamtlichen Leitungen für Pädagogik und Verwaltung, die Auftragssachbearbeitung, die Haustechnik und die Hauswirtschaft, ebenso die Plätze der Freiwilligendienstleistenden. Die Auftragssachbearbeitung arbeitet, wie im Organigramm dargestellt, zur Hälfte für das Rüsthaus. Die Teamer*innen sind dagegen projektbezogen tätig. Sie erhalten für die Klassenfahrten einen Vertrag, der über die Jugendleiterpauschale abgerechnet wird. Für den Umgestaltungsprozess bis 2030 wurde zusätzlich die Stelle des Übergangsmanagements geschaffen. Sie ist auf vier Jahre projektbefristet, die Vergütung orientiert sich am öffentlichen Dienst. Neben der Leitung Pädagogik und der Leitung Verwaltung ist sie eine von drei Leitungen im BZW und direkt der Geschäftsführung des BSG unterstellt.
 
 ## Exkurs: Pfadfinderpädagogik
 
@@ -62,17 +60,17 @@ Wie sehr diese Haltung, vielleicht sogar eine Lebenseinstellung, einen prägt, h
 
 ## 4 Auswertung der Praktikumserfahrung im Hinblick auf die Berufsrolle (Reflexion)
 
-Mindestens die Hälfte des Berichts (4–5 Seiten). Unterpunkte laut Handreichung: 4.1 Erfahrungen mit der Zielgruppe, 4.2 Methodische Möglichkeiten der Arbeit mit der Zielgruppe, 4.3 Zentrale Tätigkeiten, Erfahrungen und erlernte Kompetenzen, 4.4 Beschreibung und Reflexion eines Falls, 4.5 Berufliche Aufgaben und Stellung von Sozialarbeiter*innen in der Institution. Aus 4 können Punkte ausgewählt und eigene ergänzt werden.
+Nun reflektiere ich meine Erfahrungen im Praktikum im Hinblick auf die Berufsrolle. Ich beginne mit der Zielgruppe und den Methoden, mit denen wir auf den Klassenfahrten gearbeitet haben.
 
 ### 4.1 Erfahrungen mit der Zielgruppe
 
-Meine Zielgruppe waren Schulklassen, in meinem Fall ausschließlich sechste Klassen. Nach Westernohe kommen am häufigsten vierte und sechste Klassen. Das Programm entspricht in vielem einem Pfadfinderlager, und genau das hat mich überrascht: Inhaltlich machte ich dasselbe wie in meiner eigenen Gruppe, aber mit deutlich mehr Kindern, die ich nicht kannte und die teils ganz andere Vorerfahrungen mit Wald, Natur und Abläufen hatten. Meine Pfadfinderkinder können vieles schon, für sie ist es selbstverständlich. Hier war es das nicht.
+Meine Zielgruppe waren Schulklassen, in meinem Fall ausschließlich sechste Klassen. Nach Westernohe kommen am häufigsten vierte und sechste Klassen. Das Programm entspricht in vielem einem Pfadfinderlager, und genau das hat mich überrascht: Ich habe inhaltlich dasselbe gemacht wie in meiner eigenen Gruppe, nur mit deutlich mehr Kindern, die ich nicht kannte. Viele von ihnen hatten ganz andere Vorerfahrungen mit Wald, Natur und Abläufen. Meine Pfadfinderkinder können vieles schon, für sie ist es selbstverständlich. Hier war es das nicht.
 
 Besonders deutlich wurde das am Lagerfeuer. Ein Kind stand im Rauch, seine Augen tränten, und es kam nicht von selbst auf die Idee, aus dem Rauch zu gehen. Erst auf unseren Hinweis hin trat es zur Seite. Mir wurde klar, dass Reaktionen, die für mich selbstverständlich sind, erlernt werden müssen.
 
 Einen deutlichen Unterschied habe ich zwischen den Schularten erlebt. Meine ersten beiden Klassenfahrten waren mit einer Mittelschule, die beiden letzten mit einem Gymnasium. Bei den Mittelschulklassen hatte ich den Eindruck, dass einige Kinder aus schwierigeren Verhältnissen kamen und manche noch nie im Wald gewesen waren. Ein Schulbegleiter der Mittelschule bestätigte mir im Gespräch, dass das leider nicht ungewöhnlich sei und dass manche Kinder zum Beispiel die Uhr nicht lesen konnten. Das hat mich nachdenklich gemacht.
 
-Zugleich hatte es für die Arbeit einen positiven Effekt: Die Mittelschulkinder waren viel leichter zu begeistern. Das Lagerfeuer war für sie ein Highlight, der Wald ebenso. Für die Gymnasialklassen war beides weniger besonders. Dafür konnte ich bei ihnen an einem ganz anderen Punkt ansetzen, zum Beispiel bei der Rallye über den Zeltplatz, und anspruchsvollere Aufgaben stellen. Ich musste das Programm dort aber auch anspruchsvoller gestalten.
+Für die Arbeit hatte das aber auch einen positiven Effekt: Die Mittelschulkinder waren viel leichter zu begeistern. Das Lagerfeuer war für sie ein Highlight, der Wald ebenso. Für die Gymnasialklassen war beides weniger besonders. Dafür konnte ich bei ihnen an einem ganz anderen Punkt ansetzen, zum Beispiel bei der Rallye über den Zeltplatz, und anspruchsvollere Aufgaben stellen. Ich musste das Programm dort aber auch anspruchsvoller gestalten.
 
 ### 4.2 Methodische Möglichkeiten der Arbeit mit der Zielgruppe
 
@@ -81,3 +79,15 @@ Auf Klassenfahrten, besonders mit dem Programm „Gemeinsam stark auf großer Fa
 Eine weitere methodische Grundlage war Learning by Doing als Teil der Pfadfinderischen Methodik. Dazu will ich noch genauer ausführen, wie das im Alltag der Klassenfahrten konkret aussah.
 
 Dazu kam Material aus einem eigenen Raum. Für alle unsere Methoden, Spiele und Workshops konnten wir auf das Material vom Bundeszentrum zugreifen.
+
+### 4.3 Zentrale Tätigkeiten, Erfahrungen und erlernte Kompetenzen
+
+[Noch offen, wird gemeinsam erarbeitet.]
+
+### 4.4 Beschreibung und Reflexion eines Falls
+
+[Noch offen, wird gemeinsam erarbeitet.]
+
+### 4.5 Berufliche Aufgaben und Stellung von Sozialarbeiter*innen in der Institution
+
+[Noch offen, wird gemeinsam erarbeitet.]
