@@ -1,3 +1,5 @@
+Hallo
+
 # Projektbericht Praxis I – Bundeszentrum Westernohe
 
 Arbeitsstand 7. Dezember. Abgabe: 15. Dezember, 8–10 Seiten Text. Punkt 4 mindestens die Hälfte. Vornamen werden nicht genannt, nur Funktionen. Abkürzungen: BZW = Bundeszentrum Westernohe, BSG = Bundesamt Sankt Georg e. V.
