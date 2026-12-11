@@ -54,7 +54,7 @@ Alle Stellen im BZW trägt das BSG. Dazu gehören die hauptamtlichen Leitungen f
 
 ## Exkurs: Pfadfinderpädagogik
 
-Ich möchte an dieser Stelle auf die Pfadfinderpädagogik eingehen, weil ich sie für relevant halte. Sie prägt die Menschen, die im Bundeszentrum Westernohe arbeiten, und damit den gesamten Praktikumskontext. Das, was wir auf den Klassenfahrten gemacht haben, und unsere Handlungsweise dort bauen darauf auf, was ich selbst bei den Pfadfinder*innen gelernt habe. Die Teamer*innen erleben diese Pädagogik schon ihr ganzes Leben. Sie hat sie stark geprägt, auch darin, wie sie als Menschen sind. Genau mit dieser Pädagogik gehen sie an die Kinder und an die Klassenfahrt heran.
+Ich möchte an dieser Stelle auf die Pfadfinderpädagogik eingehen, weil ich sie für relevant halte. Das Bundeszentrum Westernohe ist als Bundeszentrum der Pfadfinder*innen insgesamt vom Pfadfindergeist durchzogen, und dieser prägt vor allem uns Teamer*innen. Das, was wir auf den Klassenfahrten gemacht haben, und unsere Handlungsweise dort bauen darauf auf, was ich selbst bei den Pfadfinder*innen gelernt habe. Die Teamer*innen erleben diese Pädagogik schon ihr ganzes Leben. Sie hat sie stark geprägt, auch darin, wie sie als Menschen sind. Genau mit dieser Pädagogik gehen sie an die Kinder und an die Klassenfahrt heran.
 
 Die DPSG versteht sich als Erziehungsverband mit eigenem Erziehungsauftrag, als Werkstatt der Demokratie und als Ort nonformaler Bildung. Grundlage ist die Pfadfinderische Methodik, die aus acht zusammenhängenden Elementen besteht: Gesetz und Versprechen, Groß- und Kleingruppe, Lebendiges Mitglied der Gemeinde, Learning by Doing, Natur, Persönliche Weiterentwicklung, Stil und Kultur sowie Unterstützung durch Erwachsene.
 
